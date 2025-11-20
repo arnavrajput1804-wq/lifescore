@@ -1,0 +1,1 @@
+- [ ] Modify components/auth/signup-form.tsx to add submission logic that redirects to /dashboard upon form submission
